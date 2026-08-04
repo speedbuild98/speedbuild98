@@ -3,15 +3,15 @@ name: Todoist Readme
 on:
   workflow_dispatch:
   schedule:
-    # Runs every minute 
-    - cron: '* * * * *'
+    # Once a day — every-minute cron was wasteful and flaky
+    - cron: "0 12 * * *"
 
 jobs:
   update-readme:
-    name: Update todoist stats
+    name: Update Todoist stats
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
       - uses: abhisheknaiidu/todoist-readme@master
         with:
           TODOIST_API_KEY: ${{ secrets.TODOIST_API_KEY }}
