@@ -3,10 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gallardolautaro.com/"><img src="https://img.shields.io/badge/Portfolio-gallardolautaro.com-1278ba?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.sentrix.ar"><img src="https://img.shields.io/badge/Sentrix-sentrix.ar-1278ba?style=for-the-badge&logo=vercel&logoColor=white" alt="Sentrix" /></a>
   <a href="https://www.linkedin.com/in/lautagallardogg/"><img src="https://img.shields.io/badge/LinkedIn-lautagallardogg-1278ba?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:dev.gallardolautaro@gmail.com"><img src="https://img.shields.io/badge/Email-dev.gallardolautaro-1278ba?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.sentrix.ar"><img src="https://img.shields.io/badge/Sentrix-sentrix.ar-1278ba?style=for-the-badge&logo=vercel&logoColor=white" alt="Sentrix" /></a>
 </p>
 
 <h1 align="center">Lautaro Gallardo</h1>
@@ -198,12 +197,10 @@ Web development plus operations: data entry, logistics, permits, and work report
 ---
 
 <p align="center">
-  <img src="https://www.gallardolautaro.com/spartan.svg" width="56" alt="Spartan mark" /><br/><br/>
   <b>Building products people actually use — one commit at a time.</b><br/>
   <sub>
-    <a href="https://www.gallardolautaro.com/">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/lautagallardogg/">LinkedIn</a> ·
     <a href="https://www.sentrix.ar">Sentrix</a> ·
+    <a href="https://www.linkedin.com/in/lautagallardogg/">LinkedIn</a> ·
     <a href="mailto:dev.gallardolautaro@gmail.com">Email</a>
   </sub>
 </p>
