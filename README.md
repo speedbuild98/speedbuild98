@@ -6,13 +6,13 @@
   <a href="https://www.gallardolautaro.com/"><img src="https://img.shields.io/badge/Portfolio-gallardolautaro.com-1278ba?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/lautagallardogg/"><img src="https://img.shields.io/badge/LinkedIn-lautagallardogg-1278ba?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:dev.gallardolautaro@gmail.com"><img src="https://img.shields.io/badge/Email-dev.gallardolautaro-1278ba?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://conlarahub.com"><img src="https://img.shields.io/badge/ConlaraHub-Live-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="ConlaraHub" /></a>
+  <a href="https://www.sentrix.ar"><img src="https://img.shields.io/badge/Sentrix-sentrix.ar-1278ba?style=for-the-badge&logo=vercel&logoColor=white" alt="Sentrix" /></a>
 </p>
 
 <h1 align="center">Lautaro Gallardo</h1>
 
 <p align="center">
-  <b>Full Stack Engineer</b> @ <a href="https://www.vokal.com/">Vokal</a> · Building AI-powered products<br/>
+  <b>Full Stack Engineer</b> @ <a href="https://www.vokal.com/">Vokal</a> · Leading local product teams in Argentina<br/>
   React · React Native · Next.js · TypeScript · Node.js · 6+ years · Open to work
 </p>
 
@@ -26,32 +26,42 @@ const lautaro = {
   role: "Full Stack Engineer",
   experience: "6+ years",
   languages: ["Spanish (Native)", "English (B2)", "Portuguese (A1)"],
-  currently: ["Vokal", "Solvo Global Careers"],
-  building: "ConlaraHub — multi-tenant SaaS for WhatsApp + AI business automation",
-  focus: ["Product engineering", "Performance", "Clean UI/UX", "AI integrations"],
+  currently: ["Vokal", "Solvo Global Careers", "Sentrix (local ventures)"],
+  building: "Sentrix — AI + CRM for local businesses without a website",
+  focus: [
+    "Leading small engineering/design teams",
+    "Shipping local market products",
+    "Performance & clean UI/UX",
+    "AI-assisted sales workflows",
+  ],
 };
 ```
 
-I ship production web products end-to-end: B2B portals, marketplaces, fintech flows, and AI-powered SaaS — with strong frontend craft and solid full-stack ownership.
+I ship production web products end-to-end for global clients — and in parallel I lead local projects in Argentina, directing a team behind me (engineering, design, and ops) to turn ideas into real businesses.
 
 ---
 
-## Featured — ConlaraHub
+## Featured — Sentrix
 
 <p align="center">
-  <a href="https://conlarahub.com"><img src="https://img.shields.io/badge/Live-conlarahub.com-1278ba?style=for-the-badge&logo=vercel&logoColor=white" alt="ConlaraHub live" /></a>
+  <a href="https://www.sentrix.ar"><img src="https://img.shields.io/badge/Live-sentrix.ar-1278ba?style=for-the-badge&logo=vercel&logoColor=white" alt="Sentrix live" /></a>
 </p>
 
-**Multi-tenant SaaS for business automation with WhatsApp + AI**
+**[sentrix.ar](https://www.sentrix.ar) — AI-powered CRM to convert local businesses without a website into clients**
 
-Built from scratch as a solo developer. ConlaraHub automates commerce, POS, subscriptions, and appointments through an AI-powered WhatsApp bot.
+I run Sentrix as a local venture: I direct the product vision and a team behind me while we ship the public site + internal CRM that powers outreach for businesses across Argentina.
 
-- Real-time order management & dashboards for business owners  
-- AI assistant (GPT-4o) for conversational commerce  
-- Stock tracking, payments, and multi-tenant architecture  
-- WhatsApp automation via Baileys  
+Pipeline we built and operate:
 
-**Stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS · Prisma · PostgreSQL · Supabase · OpenAI · Baileys · Vercel · Railway
+**CSV → prioritize → AI proposal → demo landing → screenshot → WhatsApp message → follow-up → client**
+
+- Public brand site + internal CRM (roles: admin, sales, design, developer)  
+- Batch CSV import, priority scoring, and commercial dashboards  
+- AI-generated proposals and WhatsApp outreach  
+- Public demo landings (`/demo/[slug]`) to close local deals  
+- Follow-ups, contact tracking, and converted-client pipeline  
+
+**Stack:** Next.js 16 · TypeScript · Tailwind CSS · shadcn/ui · Prisma · PostgreSQL · OpenAI · Playwright · Vercel
 
 ---
 
@@ -193,7 +203,7 @@ Web development plus operations: data entry, logistics, permits, and work report
   <sub>
     <a href="https://www.gallardolautaro.com/">Portfolio</a> ·
     <a href="https://www.linkedin.com/in/lautagallardogg/">LinkedIn</a> ·
-    <a href="https://conlarahub.com">ConlaraHub</a> ·
+    <a href="https://www.sentrix.ar">Sentrix</a> ·
     <a href="mailto:dev.gallardolautaro@gmail.com">Email</a>
   </sub>
 </p>
